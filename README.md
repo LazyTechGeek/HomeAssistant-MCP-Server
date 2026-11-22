@@ -58,10 +58,17 @@ To switch it off later, use the three-dot menu on the card and choose **Disable*
 
 Click the **cog** next to **Main URL**:
 
+![Main URL options with Expose all AI tools on](images/mcp-options-expose-all-on.png)
+
 - **Expose all AI tools** (on by default): gives the AI every tool set, including ones integrations add later. Turn it off to pick your own.
 - **AI tools**: appears when the option above is off.
   - **Device control**: only the devices you've exposed to voice assistants (**Settings → Voice assistants → Expose**). It can control those, nothing else.
   - **Home Assistant**: everything, including unexposed entities, logs, history and integrations. Needs an administrator account.
+  - Integrations can add their own sets, for example **Frigate Services**.
+
+  ![AI tools list with Device control, Home Assistant and Frigate Services](images/mcp-options-ai-tools-list.png)
+
+  The **Home Assistant** set can: search all your entities, devices, areas, automations, scripts and scenes; run any action; test templates; list integrations and their errors, and reload them; read your logs; get history statistics; and get system info. It can't create or edit automations or dashboards.
 - **Require an administrator account** (on by default): only admins can log in through the Main URL. Always on when the Home Assistant set is exposed.
 - **Read-only** (off by default): the AI can look but not touch. It can read states and logs, but can't switch anything or reload integrations.
 
