@@ -10,7 +10,7 @@ Claude connects to Home Assistant **from Anthropic's cloud**, even when you use 
 
 ▶ **Watch this step:** [Open Add custom connector (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
-This is the same on the website ([claude.ai](https://claude.ai)) and in the Claude desktop app.
+The steps are the same on the website ([claude.ai](https://claude.ai)) and in the Claude desktop app. The screenshots are from the website; the desktop app looks almost identical (it just doesn't show the "Claude" title above the menu).
 
 1. In the menu on the top left, click **Plugins**
 
