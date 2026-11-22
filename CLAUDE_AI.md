@@ -58,7 +58,9 @@ To check it's connected, go to **Plugins** and search for the name you gave it. 
 
 ![Home Assistant custom connector found in Plugins](images/claude-connector-search.png)
 
-PLACEHOLDER: screenshot of the connector's page once opened.
+Click it to open its page. You should see **Connected** with a tick, plus the tools Claude can use, split into **Read-only tools** and **Write/delete tools**:
+
+![Home Assistant connector page showing Connected](images/claude-connector-connected.png)
 
 ## Step 5 – Test it
 
