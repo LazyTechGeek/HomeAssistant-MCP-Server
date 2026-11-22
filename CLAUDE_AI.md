@@ -54,7 +54,11 @@ Home Assistant's login page opens and tells you that Claude is asking for access
 
 ![Home Assistant login page asking to give Claude access](images/claude-8-home-assistant-login.png)
 
-PLACEHOLDER: screenshot of the connected connector in Claude.
+To check it's connected, go to **Plugins** and search for the name you gave it. It shows as a **Custom connector**:
+
+![Home Assistant custom connector found in Plugins](images/claude-connector-search.png)
+
+PLACEHOLDER: screenshot of the connector's page once opened.
 
 ## Step 5 – Test it
 
