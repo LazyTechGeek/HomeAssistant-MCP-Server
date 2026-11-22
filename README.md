@@ -194,6 +194,8 @@ Is anything still on downstairs? Turn it all off.
 - **Login keeps failing**: the address you use must match the **External URL** (or **Internal URL**) in **Settings → System → Network**.
 - **Locked out after failed logins**: check `ip_bans.yaml` in your config folder, remove your IP address, restart Home Assistant and try again.
 - **Using a reverse proxy or tunnel**: make sure Home Assistant trusts forwarded headers (`use_x_forwarded_for` and `trusted_proxies`).
+- **ChatGPT: "We couldn't confirm the connection" or "couldn't reach Home Assistant"**: the address must end with `/api/mcp`, not just `/mcp` or nothing. See the [ChatGPT guide](CHATGPT.md#step-3--connect-and-log-in).
+- **ChatGPT: "Some app settings were rejected"**: you probably entered a local `http://` address. See [Step 4](#step-4--copy-your-mcp-server-url).
 - **Non-admin account refused**: see the note at the end of [Step 3](#step-3--create-a-dedicated-account-optional-recommended).
 
 ---
