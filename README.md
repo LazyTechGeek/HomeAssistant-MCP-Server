@@ -129,7 +129,7 @@ https://EXAMPLE.ui.nabu.casa/api/mcp
 
 Pick your app. Each guide has screenshots and has been tested.
 
-### 🟠 [Claude (website and desktop app) →](CLAUDE.md)
+### 🟠 [Claude (website and desktop app) →](CLAUDE_AI.md)
 
 ### 🟢 [ChatGPT (website and desktop app) →](CHATGPT.md)
 

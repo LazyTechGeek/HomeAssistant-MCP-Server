@@ -1,6 +1,6 @@
 # Connect ChatGPT (website and desktop app)
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
+[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
 
 *Article last updated: DD Month 2026*
 
@@ -31,4 +31,4 @@ Click **Continue to Home Assistant** when ChatGPT offers to connect, then log in
 Turn on the bedroom light
 ```
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
+[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)

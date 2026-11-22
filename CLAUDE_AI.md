@@ -1,6 +1,6 @@
 # Connect Claude (website and desktop app)
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
+[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
 
 *Article last updated: DD Month 2026*
 
@@ -10,30 +10,17 @@ Claude connects to Home Assistant **from Anthropic's cloud**, even when you use 
 
 ▶ **Watch this step:** [Open Add custom connector (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
-**Quickest way:** go to [claude.ai/plugins](https://claude.ai/plugins), click **Add** (top right), then **Add custom connector**.
+This is the same on the website ([claude.ai](https://claude.ai)) and in the Claude desktop app.
 
-![Plugins page with the Add menu open](images/claude-4-plugins-add-custom-connector.png)
+1. In the menu on the top left, click **Plugins**
 
-<details>
-<summary>Prefer to click your way there?</summary>
+   ![Claude menu with Plugins highlighted](images/claude-plugins-menu.png)
 
-1. Click your name in the bottom left, then **Settings**
+2. Click **Add** (top right), then **Add custom connector**
 
-   ![Profile menu with Settings highlighted](images/claude-1-profile-menu-settings.png)
+   ![Plugins page with the Add menu open](images/claude-plugins-add-custom-connector.png)
 
-2. Click **Plugins**, then the **Connectors** tab
-
-   ![Settings, Plugins, Connectors](images/claude-2-settings-plugins-connectors.png)
-
-3. Scroll to the bottom and click **Browse plugins**, then **Add → Add custom connector**
-
-   ![Browse plugins link](images/claude-3-browse-plugins-link.png)
-
-</details>
-
-> The official docs say to use the **Add** button on the connectors page, but that page doesn't have one. The Add button is on the **Plugins** page.
-
-**Claude Desktop:** PLACEHOLDER: confirm the path in the desktop app and add screenshots.
+> The official docs mention a connectors page. The quickest route is **Plugins → Add**. Going through **Settings → Plugins** shows your connectors but no Add button.
 
 ## Step 2 – Name and URL
 
@@ -79,4 +66,4 @@ Turn on the bedroom light
 
 Claude asks permission before using each tool, unless you choose to always allow it. The connector also works in the Claude phone app.
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
+[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md) · [OpenCode](OPENCODE.md)
