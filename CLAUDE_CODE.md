@@ -8,7 +8,7 @@ Claude Code is Claude in your terminal. It needs an **HTTPS** address, so use yo
 
 > PLACEHOLDER: steps from the official docs, still to test.
 
-1. Install Claude Code and log in.
+1. [Install Claude Code](https://claude.com/product/claude-code) and log in.
 2. Add Home Assistant (replace the URL with yours):
 
    ```
