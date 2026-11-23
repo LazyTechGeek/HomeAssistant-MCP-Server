@@ -27,7 +27,7 @@ Connect an AI app like Claude or ChatGPT to Home Assistant, so you can chat to y
 ## What you need
 
 - Home Assistant 2025.2 or newer
-- An AI app that supports MCP (this guide covers Claude, ChatGPT, Claude Code, Codex and OpenCode)
+- An AI app that supports MCP (this guide covers Claude, ChatGPT, Claude Code and Codex)
 - For cloud apps (Claude, ChatGPT): Home Assistant reachable from the internet over **HTTPS on the standard port**. Home Assistant Link (Nabu Casa) is the easiest. Using DuckDNS? See [Remote access and DuckDNS](#remote-access-and-duckdns).
 - An administrator account if you want the AI to see everything (see Step 2)
 
@@ -121,7 +121,7 @@ https://EXAMPLE.ui.nabu.casa/api/mcp
 
 - **Home Assistant Link (Nabu Casa):** works as it is.
 - **DuckDNS:** *(PLACEHOLDER: confirm by testing)* Cloud apps can't connect to an address with a custom port, so `https://example.duckdns.org:8123/api/mcp` won't work. It should work if Home Assistant is reachable on the standard HTTPS port (443), for example through a reverse proxy like Nginx.
-- **Local apps** (Claude Code, Codex, OpenCode) run on your computer. Codex and OpenCode can use a local address; Claude Code needs HTTPS.
+- **Terminal apps** (Claude Code, Codex) run on your computer. Claude Code needs an HTTPS address.
 
 ## Step 5 – Connect your AI app
 
@@ -137,7 +137,6 @@ Pick your app. Each guide has screenshots and has been tested.
 
 ### ⌨️ [Codex →](CODEX.md)
 
-### ⌨️ [OpenCode →](OPENCODE.md)
 
 ## Step 6 – Test it
 
