@@ -35,6 +35,17 @@ A warning appears. HA-MCP is made by the community and isn't reviewed or support
 
 ![Install warning with the Install button highlighted](images/ha-mcp-5-install-warning.png)
 
+Home Assistant then asks what to add. Choose **HA-MCP Server (recommended)**.
+
+![Choosing HA-MCP Server (recommended)](images/ha-mcp-6-choose-server.png)
+
+| Option | What it is | Do you need it? |
+|---|---|---|
+| **HA-MCP Server** *(recommended)* | The full ha-mcp server, running inside Home Assistant. This is what your AI app connects to. | **Yes**, this is the one most people want. |
+| **HA-MCP File & YAML Tools** *(optional)* | Extra tools that let the AI read and edit files and YAML (like `configuration.yaml`). They're off by default and need turning on separately. | **No**, not to get started. Only add it if you later want the AI editing your config files. |
+
+> Want the File & YAML Tools later? Go to **Settings → Devices & services → Add integration**, search for **HA-MCP**, and choose **HA-MCP File & YAML Tools**. You can add it at any time.
+
 ## Step 2 – Restart Home Assistant
 
 Restart Home Assistant so the integration loads.
@@ -73,7 +84,7 @@ Create a separate account just for the AI, or use an existing admin account that
 
 *Wording from the official quick start; screenshots to be added as it's tested.*
 
-1. Go to **Settings → Devices & services → Add integration**, search for **HA-MCP** and choose **HA-MCP Server**.
+1. If you chose **HA-MCP Server** straight after installing, you're already on this step. Otherwise, go to **Settings → Devices & services → Add integration**, search for **HA-MCP** and choose **HA-MCP Server**.
 
    <!-- SCREENSHOT: Add integration search with HA-MCP -->
    <!-- SCREENSHOT: choosing HA-MCP Server -->
