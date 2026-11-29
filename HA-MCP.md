@@ -45,9 +45,29 @@ Note the **user name** and **password**. The installer doesn't offer a drop-down
 
 ### Option B – Long-lived token on your own account
 
-Click your name at the bottom of the sidebar → **Security** tab → **Long-lived access tokens** → **Create token**. Copy it straight away: it's only shown once.
+At the bottom of the sidebar, click your **profile name**.
 
-<!-- SCREENSHOT: Security tab, Long-lived access tokens -->
+![Your profile name at the bottom of the sidebar](images/ha-mcp-token-1-profile.png)
+
+At the bottom of your profile page, click **Security**.
+
+![Security in the profile options](images/ha-mcp-token-2-security.png)
+
+Scroll to the bottom of the page to **Long-lived access tokens** and click **Create token**.
+
+![Create token button](images/ha-mcp-token-3-create-token.png)
+
+Give the token a name you'll recognise later, for example `HA-MCP`, and click **Create token**.
+
+![Naming the token HA-MCP](images/ha-mcp-token-4-name.png)
+
+Click **Copy** and paste the token somewhere safe, like a password manager.
+
+> **You'll only see this token once.** If you lose it, delete it and create a new one. **Treat it like a password:** it gives full administrator access to your Home Assistant, from anywhere, for 10 years. Never share it or post it in screenshots.
+
+![Token created, with the Copy button highlighted](images/ha-mcp-token-5-copy.png)
+
+> **Tip:** while you're on the Security page, check your other tokens and delete any you no longer use, and consider turning on **multi-factor authentication** for your account.
 
 ## Step 2 – Install HA-MCP from the Marketplace
 
