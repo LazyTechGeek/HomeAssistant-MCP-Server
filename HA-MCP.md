@@ -11,7 +11,7 @@ This is the **community ha-mcp** integration, installed from the Home Assistant 
 1. [Choose and set up the account the server uses](#step-1--choose-and-set-up-the-account-the-server-uses)
 2. [Install HA-MCP from the Marketplace](#step-2--install-ha-mcp-from-the-marketplace)
 3. [Fill in the HA-MCP Server settings](#step-3--fill-in-the-ha-mcp-server-settings)
-4. [Restart Home Assistant (if asked)](#step-4--restart-home-assistant-if-asked)
+4. [Name and assign](#step-4--name-and-assign)
 5. [Copy the connect URL](#step-5--copy-the-connect-url)
 6. [Paste the URL into your AI app](#step-6--paste-the-url-into-your-ai-app)
 
@@ -146,35 +146,46 @@ Fill in **one** of these, depending on your choice in Step 1.
 
 ### How AI apps connect
 
-By default nothing outside Home Assistant can connect, so choose at least one:
+For this guide, leave both settings on their defaults: **Disabled** and **This machine only (loopback)**. You can change them later in the integration options.
 
 ![Remote access and network access options](images/ha-mcp-8-server-form-access.png)
 
-**Remote access through Home Assistant** (for Claude, ChatGPT and other apps that connect over the internet, including through Home Assistant Link / Nabu Casa):
+> **What the defaults mean**
+>
+> HA-MCP doesn't have its own AI. It's a toolbox that an AI uses. With the defaults:
+>
+> - ✅ The **HA-MCP sidebar panel** and **Home Assistant's own conversation agents** (Assist) can use it.
+> - ❌ **Claude, ChatGPT and other apps** (web, desktop or phone) can't reach it. They need **Remote access** switched on.
+
+What the options do:
+
+**Remote access through Home Assistant** lets apps like Claude and ChatGPT connect over the internet, through your Home Assistant address (Home Assistant Link / Nabu Casa works).
 
 | Option | What it means |
 |---|---|
 | **Disabled** *(default)* | No remote access |
-| **Home Assistant sign-in** | Apps like Claude log in with a Home Assistant administrator account. Safer. |
+| **Home Assistant sign-in** | The app opens a Home Assistant login and you sign in with an administrator account. Safer. |
 | **Legacy OAuth (Client ID and Secret)** | For apps that need a Client ID and Secret pasted in. Most people won't need it. |
 | **Secret URL (no sign-in)** | The link itself is the password. Simplest, but anyone who has it can use every tool. |
 
-<!-- DECISION: which option the guide recommends, once tested with Claude/ChatGPT -->
+<!-- DECISION: which option the guide recommends for Claude/ChatGPT, once Dave has tested -->
 
-**Network access** (who can connect to the server directly on your network):
+**Network access** lets devices connect to the server's own port directly, without going through Home Assistant:
 
-- **This machine only (loopback)** *(default)*: the safe choice if you're only using remote access
-- **Local network**: other devices on your network can connect using a secret local URL
+| Option | What it means |
+|---|---|
+| **This machine only (loopback)** *(default)* | Nothing else can connect directly. The safe choice. |
+| **Local network** | Other devices at home (for example a PC running Claude Code) can connect, using a secret local URL from the Configure screen |
 
 Click **Submit**.
 
-<!-- SCREENSHOT: filled-in form (blur anything sensitive) -->
+## Step 4 – Name and assign
 
-## Step 4 – Restart Home Assistant (if asked)
+Leave the device name as **HA-MCP Server**. Optionally pick an **Area** (I used the room my Home Assistant box is in). Click **Finish**.
 
-*To confirm whether a restart is needed with the Marketplace install.*
+![Name and assign, with an area chosen](images/ha-mcp-9-name-and-assign.png)
 
-<!-- SCREENSHOT (optional): restart prompt -->
+<!-- TO CONFIRM: any restart prompt after Finish -->
 
 ## Step 5 – Copy the connect URL
 
