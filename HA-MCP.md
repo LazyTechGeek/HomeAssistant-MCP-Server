@@ -191,6 +191,10 @@ You'll land on the **HA-MCP Server** device page.
 
 > **"+1 disabled entity"** is the **Access** switch. It's disabled on purpose, so leave it. Turned on, it becomes an on/off switch for the whole server, which automations could flip by accident.
 
+An **HA-MCP** panel also appears in your sidebar. It's where you manage tools and server settings.
+
+![HA-MCP in the sidebar](images/ha-mcp-14-sidebar-panel.png)
+
 <!-- TO CONFIRM: any restart prompt after Finish -->
 
 ## Step 5 – Copy the connect URL
