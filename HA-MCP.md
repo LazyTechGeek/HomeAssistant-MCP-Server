@@ -185,6 +185,12 @@ Leave the device name as **HA-MCP Server**. Optionally pick an **Area** (I used 
 
 ![Name and assign, with an area chosen](images/ha-mcp-9-name-and-assign.png)
 
+You'll land on the **HA-MCP Server** device page.
+
+![HA-MCP Server device page](images/ha-mcp-10-device-page.png)
+
+> **"+1 disabled entity"** is the **Access** switch. It's disabled on purpose, so leave it. Turned on, it becomes an on/off switch for the whole server, which automations could flip by accident.
+
 <!-- TO CONFIRM: any restart prompt after Finish -->
 
 ## Step 5 – Copy the connect URL
