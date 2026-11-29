@@ -47,13 +47,15 @@ Click **Add user** in the bottom right.
 
 ![Add user button](images/ha-mcp-account-4-add-user.png)
 
-Choose a **display name**, **username** and **password**, then turn on **both** switches (they start off):
+Create the account as follows:
 
-- **Display name:** anything you'll recognise, for example `HA-MCP`
-- **Username:** for example `ha-mcp`. Note it down, because you'll type it into the installer.
-- **Password:** a strong one. It's only used once, during setup.
-- **Local access only:** turn **on**
-- **Administrator:** turn **on**
+| Field | What to enter |
+|---|---|
+| **Display name** | Anything you'll recognise, for example `HA-MCP` |
+| **Username** | For example `ha-mcp`. Note it down: you'll type it into the installer. |
+| **Password** / **Confirm password** | A strong password. It's only used once, during setup. |
+| **Local access only** | Turn **on** (starts off) |
+| **Administrator** | Turn **on** (starts off) |
 
 Then click **Create**.
 
