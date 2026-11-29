@@ -4,16 +4,52 @@
 
 This is the **community ha-mcp** integration, installed from the Home Assistant Marketplace. It's separate from the built-in MCP Server covered in the [main guide](README.md).
 
+> **Why this order?** The official quick start asks you to choose an account in step 3, but the installer asks for that account's details **during** the install. So we set the account up **first**, to save going back and forth.
+
 ## Contents
 
-1. [Install the MCP integration](#step-1--install-the-mcp-integration)
-2. [Restart Home Assistant](#step-2--restart-home-assistant)
-3. [Decide which administrator account the server acts as](#step-3--decide-which-administrator-account-the-server-acts-as)
-4. [Add the HA-MCP Server integration](#step-4--add-the-ha-mcp-server-integration)
+1. [Choose and set up the account the server uses](#step-1--choose-and-set-up-the-account-the-server-uses)
+2. [Install HA-MCP from the Marketplace](#step-2--install-ha-mcp-from-the-marketplace)
+3. [Fill in the HA-MCP Server settings](#step-3--fill-in-the-ha-mcp-server-settings)
+4. [Restart Home Assistant (if asked)](#step-4--restart-home-assistant-if-asked)
 5. [Copy the connect URL](#step-5--copy-the-connect-url)
-6. [Paste the URL into your AI agent](#step-6--paste-the-url-into-your-ai-agent)
+6. [Paste the URL into your AI app](#step-6--paste-the-url-into-your-ai-app)
 
-## Step 1 – Install the MCP integration
+## Step 1 – Choose and set up the account the server uses
+
+ha-mcp acts as a Home Assistant **administrator**. Anything the AI changes is done as that account. Pick one option:
+
+| | Option A: Dedicated account *(recommended)* | Option B: Long-lived token on your own account |
+|---|---|---|
+| What you create | A new admin person just for HA-MCP | A token on your own profile |
+| What you type into the installer | That account's **user name and password** (used once, then HA-MCP makes its own token) | The **token** |
+| Works from outside your home network if it leaks? | No, it's local-only | **Yes** |
+| Changes show in the logbook as | The HA-MCP account | You |
+| Easy to switch off? | Yes, disable that one account | Delete the token |
+
+### Option A – Dedicated account *(recommended)*
+
+Go to **Settings → People → Add person** and turn on:
+
+1. **Allow login**
+2. **Local access only**
+3. **Administrator**
+
+Note the **user name** and **password**. The installer doesn't offer a drop-down, so you'll type them in.
+
+> **Never use your own login here.** If you want to use your own account, use Option B instead.
+
+<!-- SCREENSHOT: Add person dialog with the three options on -->
+
+**Name ideas:** `HA-MCP`, `AI Assistant`, `MCP Admin`
+
+### Option B – Long-lived token on your own account
+
+Click your name at the bottom of the sidebar → **Security** tab → **Long-lived access tokens** → **Create token**. Copy it straight away: it's only shown once.
+
+<!-- SCREENSHOT: Security tab, Long-lived access tokens -->
+
+## Step 2 – Install HA-MCP from the Marketplace
 
 In Home Assistant, click **Settings** at the bottom of the left-hand menu.
 
@@ -46,72 +82,60 @@ Home Assistant then asks what to add. Choose **HA-MCP Server (recommended)**.
 
 > Want the File & YAML Tools later? Go to **Settings → Devices & services → Add integration**, search for **HA-MCP**, and choose **HA-MCP File & YAML Tools**. You can add it at any time.
 
-## Step 2 – Restart Home Assistant
+## Step 3 – Fill in the HA-MCP Server settings
 
-Restart Home Assistant so the integration loads.
+### The account
 
-<!-- SCREENSHOT (optional, quick): restart prompt -->
+Fill in **one** of these, depending on your choice in Step 1:
 
-## Step 3 – Decide which administrator account the server acts as
+- **Option A:** leave **Administrator access token** empty. Enter the dedicated account's **user name** and **password**.
+- **Option B:** paste your token into **Administrator access token** and leave the user name and password empty.
 
-The server acts as a Home Assistant **administrator account**. You have two options:
+![HA-MCP Server account fields](images/ha-mcp-7-server-form-account.png)
 
-### Option 1 – A long-lived token on your account
+### How AI apps connect
 
-Create a long-lived access token on your own account and use it with the server.
+By default nothing outside Home Assistant can connect, so choose at least one:
 
-<!-- SCREENSHOT: Profile > Security > Long-lived access tokens -->
+![Remote access and network access options](images/ha-mcp-8-server-form-access.png)
 
-### Option 2 – A dedicated administrator account *(recommended)*
+**Remote access through Home Assistant** (for Claude, ChatGPT and other apps that connect over the internet, including through Home Assistant Link / Nabu Casa):
 
-Create a separate account just for the AI, or use an existing admin account that isn't your own:
+| Option | What it means |
+|---|---|
+| **Disabled** *(default)* | No remote access |
+| **Home Assistant sign-in** | Apps like Claude log in with a Home Assistant administrator account. Safer. |
+| **Legacy OAuth (Client ID and Secret)** | For apps that need a Client ID and Secret pasted in. Most people won't need it. |
+| **Secret URL (no sign-in)** | The link itself is the password. Simplest, but anyone who has it can use every tool. |
 
-1. Add a **person** with **Allow person to login** on
-2. Turn on **Local access only**
-3. Turn on **Administrator**
+<!-- DECISION: which option the guide recommends, once tested with Claude/ChatGPT -->
 
-> **Never use your own login for this option.** Create a separate account so you can switch it off or delete it later without affecting your own access.
+**Network access** (who can connect to the server directly on your network):
 
-<!-- SCREENSHOT: Add person dialog with the three options ticked -->
+- **This machine only (loopback)** *(default)*: the safe choice if you're only using remote access
+- **Local network**: other devices on your network can connect using a secret local URL
 
-**Name ideas for the demo account** (pick one, and avoid a name that gives away a real account):
+Click **Submit**.
 
-- `HA-MCP Demo`
-- `AI Assistant Test`
-- `MCP Guest Admin`
+<!-- SCREENSHOT: filled-in form (blur anything sensitive) -->
 
-## Step 4 – Add the HA-MCP Server integration
+## Step 4 – Restart Home Assistant (if asked)
 
-*Wording from the official quick start; screenshots to be added as it's tested.*
+*To confirm whether a restart is needed with the Marketplace install.*
 
-1. If you chose **HA-MCP Server** straight after installing, you're already on this step. Otherwise, go to **Settings → Devices & services → Add integration**, search for **HA-MCP** and choose **HA-MCP Server**.
-
-   <!-- SCREENSHOT: Add integration search with HA-MCP -->
-   <!-- SCREENSHOT: choosing HA-MCP Server -->
-
-2. Enter the **username and password** of the dedicated account from Step 3 (HA-MCP creates its own token), **or** paste your long-lived token if you chose Option 1.
-
-   <!-- SCREENSHOT: credentials form (blur anything sensitive) -->
-
-3. Choose how AI apps can connect. Both options start **off**, so turn on at least one:
-   - **Remote access through Home Assistant**: for apps like Claude and ChatGPT. **Secret URL** is the simplest; **Home Assistant sign-in** adds a login.
-   - **Network access: Local network**: for apps on your own network.
-
-   <!-- SCREENSHOT: connection options -->
-
-4. Click **Submit**.
-
-> **Treat the Secret URL like a password.** Anyone who has it can control your home.
+<!-- SCREENSHOT (optional): restart prompt -->
 
 ## Step 5 – Copy the connect URL
 
-Copy the **connect URL** shown by the integration.
+Copy the **connect URL** from **Settings → Devices & services → HA-MCP — Manage Home Assistant with AI → HA-MCP Server → Configure**.
+
+> **Treat this URL like a password**, especially with the Secret URL option.
 
 <!-- SCREENSHOT: Connect URL, with the URL blurred -->
 
-## Step 6 – Paste the URL into your AI agent
+## Step 6 – Paste the URL into your AI app
 
-Paste the URL into your AI agent. The steps differ by agent:
+Paste the URL into your AI app. The steps differ by app:
 
 - Claude: <!-- SCREENSHOTS -->
 - ChatGPT: <!-- SCREENSHOTS -->
