@@ -47,15 +47,17 @@ Click **Add user** in the bottom right.
 
 ![Add user button](images/ha-mcp-account-4-add-user.png)
 
-Fill in the form:
+Choose a **display name**, **username** and **password**, then turn on **both** switches (they start off):
 
 - **Display name:** anything you'll recognise, for example `HA-MCP`
-- **Username:** for example `ha-mcp`. Note it down: you'll type it into the installer.
-- **Password** and **Confirm password:** a strong password. It's only used once, during setup.
-- **Local access only:** **on**
-- **Administrator:** **on**
+- **Username:** for example `ha-mcp`. Note it down, because you'll type it into the installer.
+- **Password:** a strong one. It's only used once, during setup.
+- **Local access only:** turn **on**
+- **Administrator:** turn **on**
 
-Click **Create**.
+Then click **Create**.
+
+> **Why "Local access only"?** HA-MCP runs inside Home Assistant itself, so this account never needs to log in from outside your network. Apps like Claude and ChatGPT don't log in as this account: they connect through HA-MCP's own URL. If this account's details ever leaked, nobody could use them from the internet.
 
 ![Add user form with Local access only and Administrator turned on](images/ha-mcp-account-5-add-user-form.png)
 
