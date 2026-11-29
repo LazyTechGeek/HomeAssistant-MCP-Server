@@ -132,12 +132,17 @@ Home Assistant then asks what to add. Choose **HA-MCP Server (recommended)**.
 
 ### The account
 
-Fill in **one** of these, depending on your choice in Step 1:
+Fill in **one** of these, depending on your choice in Step 1.
 
-- **Option A:** leave **Administrator access token** empty. Enter the dedicated account's **user name** and **password**.
-- **Option B:** paste your token into **Administrator access token** and leave the user name and password empty.
+**Option A – dedicated account (recommended):** leave **Administrator access token** empty. Enter the account's **user name** (for example `ha-mcp`) and its **password**.
 
-![HA-MCP Server account fields](images/ha-mcp-7-server-form-account.png)
+![Option A: user name and password filled in](images/ha-mcp-7a-account-user.png)
+
+> HA-MCP uses the password once to create its own token for this account, then forgets it.
+
+**Option B – token:** paste your token into **Administrator access token**. Leave the user name and password empty.
+
+![Option B: administrator access token filled in](images/ha-mcp-7b-account-token.png)
 
 ### How AI apps connect
 
