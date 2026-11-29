@@ -67,6 +67,10 @@ Click **Copy** and paste the token somewhere safe, like a password manager.
 
 ![Token created, with the Copy button highlighted](images/ha-mcp-token-5-copy.png)
 
+Once you close the box, your new token appears in the list. You can delete it from here at any time with the bin icon, which immediately stops anything using it.
+
+![The HA-MCP token in the list of long-lived access tokens](images/ha-mcp-token-6-created.png)
+
 > **Tip:** while you're on the Security page, check your other tokens and delete any you no longer use, and consider turning on **multi-factor authentication** for your account.
 
 ## Step 2 – Install HA-MCP from the Marketplace
