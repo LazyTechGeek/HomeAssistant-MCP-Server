@@ -9,7 +9,7 @@ This is the **community ha-mcp** integration, installed from the Home Assistant 
 1. [Install the MCP integration](#step-1--install-the-mcp-integration)
 2. [Restart Home Assistant](#step-2--restart-home-assistant)
 3. [Decide which administrator account the server acts as](#step-3--decide-which-administrator-account-the-server-acts-as)
-4. [Step 4](#step-4--todo)
+4. [Add the HA-MCP Server integration](#step-4--add-the-ha-mcp-server-integration)
 5. [Copy the connect URL](#step-5--copy-the-connect-url)
 6. [Paste the URL into your AI agent](#step-6--paste-the-url-into-your-ai-agent)
 
@@ -69,9 +69,28 @@ Create a separate account just for the AI, or use an existing admin account that
 - `AI Assistant Test`
 - `MCP Guest Admin`
 
-## Step 4 – TODO
+## Step 4 – Add the HA-MCP Server integration
 
-Step 4 is still to be confirmed from the six-step screenshot. Add the wording here once it's been checked.
+*Wording from the official quick start; screenshots to be added as it's tested.*
+
+1. Go to **Settings → Devices & services → Add integration**, search for **HA-MCP** and choose **HA-MCP Server**.
+
+   <!-- SCREENSHOT: Add integration search with HA-MCP -->
+   <!-- SCREENSHOT: choosing HA-MCP Server -->
+
+2. Enter the **username and password** of the dedicated account from Step 3 (HA-MCP creates its own token), **or** paste your long-lived token if you chose Option 1.
+
+   <!-- SCREENSHOT: credentials form (blur anything sensitive) -->
+
+3. Choose how AI apps can connect. Both options start **off**, so turn on at least one:
+   - **Remote access through Home Assistant**: for apps like Claude and ChatGPT. **Secret URL** is the simplest; **Home Assistant sign-in** adds a login.
+   - **Network access: Local network**: for apps on your own network.
+
+   <!-- SCREENSHOT: connection options -->
+
+4. Click **Submit**.
+
+> **Treat the Secret URL like a password.** Anyone who has it can control your home.
 
 ## Step 5 – Copy the connect URL
 
