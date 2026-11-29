@@ -199,7 +199,11 @@ On the device page, click **HA-MCP — Manage Home Assistant with AI**.
 
 ![Open the HA-MCP integration](images/ha-mcp-11-open-integration.png)
 
-<!-- NEXT: integration page → Configure → connect URL -->
+On the **HA-MCP Server** entry, click the **cog** (Configure).
+
+![Configure the HA-MCP Server entry](images/ha-mcp-12-configure-cog.png)
+
+<!-- NEXT: Configure screen → connect URL -->
 
 > **Treat this URL like a password**, especially with the Secret URL option.
 
