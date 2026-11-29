@@ -195,7 +195,11 @@ You'll land on the **HA-MCP Server** device page.
 
 ## Step 5 – Copy the connect URL
 
-Copy the **connect URL** from **Settings → Devices & services → HA-MCP — Manage Home Assistant with AI → HA-MCP Server → Configure**.
+On the device page, click **HA-MCP — Manage Home Assistant with AI**.
+
+![Open the HA-MCP integration](images/ha-mcp-11-open-integration.png)
+
+<!-- NEXT: integration page → Configure → connect URL -->
 
 > **Treat this URL like a password**, especially with the Secret URL option.
 
