@@ -195,6 +195,12 @@ An **HA-MCP** panel also appears in your sidebar. It's where you manage tools an
 
 ![HA-MCP in the sidebar](images/ha-mcp-14-sidebar-panel.png)
 
+Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch for each. The **Read Only Mode** switch at the top stops the AI changing anything: it can look but not touch.
+
+![HA-MCP Settings panel, Tools tab](images/ha-mcp-15-settings-panel.png)
+
+<!-- TO EXPLAIN: other tabs (Server Settings, Backups, Tool Security Policies, Entity Visibility, Accessibility) -->
+
 <!-- TO CONFIRM: any restart prompt after Finish -->
 
 ## Step 5 – Copy the connect URL
