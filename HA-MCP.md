@@ -203,7 +203,11 @@ On the **HA-MCP Server** entry, click the **cog** (Configure).
 
 ![Configure the HA-MCP Server entry](images/ha-mcp-12-configure-cog.png)
 
-<!-- NEXT: Configure screen → connect URL -->
+The Configure screen shows your **Connect URL(s)**: one through Home Assistant Link / Nabu Casa, one for your local network.
+
+![Configure screen with the connect URLs blurred](images/ha-mcp-13-configure-screen.png)
+
+<!-- TO CHECK: install was set to Remote access = Disabled, but this screen shows connect URLs and Authentication mode = "Sign in with Home Assistant (OAuth)". Confirm whether the webhook is actually live. -->
 
 > **Treat this URL like a password**, especially with the Secret URL option.
 
