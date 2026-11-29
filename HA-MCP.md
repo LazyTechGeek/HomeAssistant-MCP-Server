@@ -29,19 +29,37 @@ ha-mcp acts as a Home Assistant **administrator**. Anything the AI changes is do
 
 ### Option A – Dedicated account *(recommended)*
 
-Go to **Settings → People → Add person** and turn on:
+The official docs say to use **Settings → People → Add person**, but all HA-MCP needs is a **login**, so **Add user** is simpler. (A *person* is only needed if you want to track someone's presence, like who's home.)
 
-1. **Allow login**
-2. **Local access only**
-3. **Administrator**
+Click **Settings** at the bottom of the sidebar.
 
-Note the **user name** and **password**. The installer doesn't offer a drop-down, so you'll type them in.
+![Settings in the sidebar](images/ha-mcp-account-1-settings.png)
+
+Scroll to the bottom of Settings and click **People**.
+
+![People in the Settings list](images/ha-mcp-account-2-people.png)
+
+Click the **Users** tab at the top.
+
+![The Users tab](images/ha-mcp-account-3-users-tab.png)
+
+Click **Add user** in the bottom right.
+
+![Add user button](images/ha-mcp-account-4-add-user.png)
+
+Fill in the form:
+
+- **Display name:** anything you'll recognise, for example `HA-MCP`
+- **Username:** for example `ha-mcp`. Note it down: you'll type it into the installer.
+- **Password** and **Confirm password:** a strong password. It's only used once, during setup.
+- **Local access only:** **on**
+- **Administrator:** **on**
+
+Click **Create**.
+
+![Add user form with Local access only and Administrator turned on](images/ha-mcp-account-5-add-user-form.png)
 
 > **Never use your own login here.** If you want to use your own account, use Option B instead.
-
-<!-- SCREENSHOT: Add person dialog with the three options on -->
-
-**Name ideas:** `HA-MCP`, `AI Assistant`, `MCP Admin`
 
 ### Option B – Long-lived token on your own account
 
