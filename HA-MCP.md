@@ -12,6 +12,7 @@ This is the **community ha-mcp** integration, installed from the Home Assistant 
 2. [Install HA-MCP from the Marketplace](#step-2--install-ha-mcp-from-the-marketplace)
 3. [Fill in the HA-MCP Server settings](#step-3--fill-in-the-ha-mcp-server-settings)
 4. [Name and assign](#step-4--name-and-assign)
+   - [Use HA-MCP with Assist](#use-ha-mcp-with-assist) (no remote access needed)
 5. [Copy the connect URL](#step-5--copy-the-connect-url)
 6. [Paste the URL into your AI app](#step-6--paste-the-url-into-your-ai-app)
 
@@ -150,12 +151,16 @@ For this guide, leave both settings on their defaults: **Disabled** and **This m
 
 ![Remote access and network access options](images/ha-mcp-8-server-form-access.png)
 
-> **What the defaults mean**
+> **Do I need Remote access? Probably not to start with.**
 >
-> HA-MCP doesn't have its own AI. It's a toolbox that an AI uses. With the defaults:
+> HA-MCP has no AI of its own. It's a toolbox, and an AI uses it. Where that AI lives decides what you need:
 >
-> - ✅ The **HA-MCP sidebar panel** and **Home Assistant's own conversation agents** (Assist) can use it.
-> - ❌ **Claude, ChatGPT and other apps** (web, desktop or phone) can't reach it. They need **Remote access** switched on.
+> | The AI you talk to | Example | Remote access needed? |
+> |---|---|---|
+> | **Inside Home Assistant**: an AI integration (OpenAI, Google, Anthropic…) set up as your **Assist conversation agent** | Typing or speaking to Assist | **No.** It works with the defaults. You just tick HA-MCP in the agent's settings (see [Use HA-MCP with Assist](#use-ha-mcp-with-assist)). |
+> | **Outside Home Assistant**: an AI app or website | Claude or ChatGPT on the web, desktop or phone | **Yes.** The app has to reach HA-MCP over the internet, so switch on a Remote access option. |
+
+<!-- TO CONFIRM on camera: with Remote access Disabled and no connector, ask ChatGPT/Claude web to do something and show it can't. -->
 
 What the options do:
 
@@ -202,6 +207,30 @@ Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch fo
 <!-- TO EXPLAIN: other tabs (Server Settings, Backups, Tool Security Policies, Entity Visibility, Accessibility) -->
 
 <!-- TO CONFIRM: any restart prompt after Finish -->
+
+## Use HA-MCP with Assist
+
+If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed.
+
+1. Go to **Settings → Devices & services** and open your AI integration (for example **OpenAI Conversation**, not AI Task).
+2. Click the **cog** on the conversation agent your Assist uses.
+3. Under **AI tools**, tick **HA-MCP Server (tool search)**. Leave **Device control** ticked.
+4. Check **Maximum tokens** isn't tiny. **150 is too low**: it gets cut off halfway through building something. Around **1000** works.
+5. Click **Submit**.
+
+![OpenAI agent AI tools, with HA-MCP Server (tool search)](images/ha-mcp-16-agent-ai-tools.png)
+
+Now ask Assist something like:
+
+```
+Create an automation called Bedroom Light Off Hall Light that turns off the hall light when the bedroom light turns on.
+```
+
+> **The model matters.** With `gpt-4o-mini`, it guessed made-up entity names (`light.hall_light`) instead of searching, and created an automation with **Unknown entity** errors. A newer, bigger model searched first and got it right first time. Always open the automation and check it.
+
+> **Tip:** give devices **aliases** that match how you talk (entity → **Voice assistants → Add alias**). My hall light is a switch called just "Hall", so I added "Hall light".
+
+<!-- TO ADD: screenshot of the working automation; exact model name that worked -->
 
 ## Step 5 – Copy the connect URL
 
