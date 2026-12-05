@@ -4,7 +4,7 @@
 
 This is the **community ha-mcp** integration, installed from the Home Assistant Marketplace. It's separate from the built-in MCP Server covered in the [main guide](README.md).
 
-> **Why this order?** The official quick start asks you to choose an account in step 3, but the installer asks for that account's details **during** the install. So we set the account up **first**, to save going back and forth.
+> **Why start with the account?** The installer asks for the account's details partway through, so it's smoother to set it up **first** and have it ready.
 
 ## Contents
 
