@@ -194,7 +194,7 @@ You'll land on the **HA-MCP Server** device page.
 
 ![HA-MCP Server device page](images/ha-mcp-10-device-page.png)
 
-> **"+1 disabled entity"** is the **Access** switch. It's disabled on purpose, so leave it. Turned on, it becomes an on/off switch for the whole server, which automations could flip by accident.
+> **"+2 disabled entities"** are the **Access** and **Read Only Mode** switches (Read Only Mode was added in 9.4.0). Both are disabled on purpose, so leave them. If you enable them, they become on/off switches that automations could flip by accident. You can turn Read Only Mode on from the HA-MCP panel instead.
 
 An **HA-MCP** panel also appears in your sidebar. It's where you manage tools and server settings.
 
