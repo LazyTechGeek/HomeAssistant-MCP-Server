@@ -10,7 +10,7 @@ This version covers **Muse** (Meta's AI app, at [muse.ai](https://muse.ai/)). Mo
 
 ## What you need
 
-- HA-MCP installed ([HA-MCP guide](HA-MCP.md))
+- HA-MCP installed: the community version from the Marketplace, not Home Assistant's built-in MCP Server ([HA-MCP guide](HA-MCP.md))
 - Home Assistant reachable from the internet over **HTTPS**. Home Assistant Cloud (Nabu Casa) works.
 - A free Muse account (sign in with your mobile number or email)
 
