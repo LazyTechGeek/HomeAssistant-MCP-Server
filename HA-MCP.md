@@ -158,7 +158,7 @@ For this guide, leave both settings on their defaults: **Disabled** and **This m
 > | The AI you talk to | Example | Remote access needed? |
 > |---|---|---|
 > | **Inside Home Assistant**: an AI integration (OpenAI, Google, Anthropic…) set up as your **Assist conversation agent** | Typing or speaking to Assist | **No.** It works with the defaults. You just tick HA-MCP in the agent's settings (see [Use HA-MCP with Assist](#use-ha-mcp-with-assist)). |
-> | **Outside Home Assistant**: an AI app or website | Claude or ChatGPT on the web, desktop or phone | **Yes.** The app has to reach HA-MCP over the internet, so switch on a Remote access option. |
+> | **Outside Home Assistant**: an AI app or website | Claude or ChatGPT on the web, desktop or phone | **Yes.** The app has to reach HA-MCP over the internet, so switch on a Remote access option. See [Use HA-MCP with Remote Access (Muse)](HA-MCP-REMOTE.md). |
 
 <!-- TO CONFIRM on camera: with Remote access Disabled and no connector, ask ChatGPT/Claude web to do something and show it can't. -->
 
@@ -262,6 +262,7 @@ The Configure screen shows your **Connect URL(s)**: one through Home Assistant L
 
 Paste the URL into your AI app. The steps differ by app:
 
+- Muse: [Use HA-MCP with Remote Access (Muse)](HA-MCP-REMOTE.md)
 - Claude: <!-- SCREENSHOTS -->
 - ChatGPT: <!-- SCREENSHOTS -->
 - Claude Code: <!-- SCREENSHOTS -->
