@@ -178,7 +178,7 @@ That's it: Muse can now read and control your Home Assistant through HA-MCP.
 - *Home Assistant Core: 2026.12.0*
 - *Supervisor: 2026.12.0*
 - *Operating System: 18.4*
-- *Frontend: <!-- TO FILL -->*
+- *Frontend: 20261125.4*
 - *HA-MCP: v9.4.0*
 - *Muse: web version (muse.ai), free plan*
 
