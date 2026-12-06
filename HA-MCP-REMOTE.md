@@ -20,7 +20,7 @@ This version covers **Muse** (Meta's AI app, at [muse.ai](https://muse.ai/)). Mo
 2. [Turn on remote access in HA-MCP](#step-2--turn-on-remote-access-in-ha-mcp)
 3. [Copy the external connect URL](#step-3--copy-the-external-connect-url)
 4. [Connect Muse](#step-4--connect-muse)
-5. [Test it](#step-5--test-it)
+5. [Confirm it's working](#step-5--confirm-its-working)
 6. [Stay in control](#stay-in-control)
 
 ## Step 1 – Use an account that can sign in remotely
@@ -129,9 +129,13 @@ Copy the **external** URL.
 
    Muse lists the HA-MCP tools it can see (77 in my test: 31 that only read, 46 that can change things) and tells you how many lights you have. If it gets that right, it's connected.
 
-## Step 5 – Test it
+## Step 5 – Confirm it's working
 
-Try a simple change you can see straight away. Use one of your own lights:
+Run two quick tests. Swap in the name of a light you actually have.
+
+### Test 1: turn a light on or off
+
+Pick something you can see change straight away. Here's an example prompt:
 
 ```
 Turn off the Kitchen light.
@@ -141,17 +145,17 @@ Turn off the Kitchen light.
 
 In my test it took about 30 seconds the first time, while Muse worked out which entity was my Kitchen light. It saves a memory of that, so it may be quicker next time.
 
-Then try creating an automation:
+### Test 2: create an automation
+
+Here's an example of the kind of prompt to use:
 
 ```
-Create an automation called "Muse test" that turns on the Bedroom light at 7am every day. Tell me which entity ID you're using, and leave the automation disabled.
+Create an automation called "Muse test" that turns on the Kitchen light at 7am every day. Tell me which entity ID you're using, and leave the automation disabled.
 ```
 
 ![Muse creating the Muse test automation](images/ha-mcp-remote-muse-8-automation-test.png)
 
-Open **Settings → Automations & scenes** and check it's there. Leaving it disabled means nothing fires by surprise. Delete it when you're done.
-
-![The Muse test automation in Home Assistant](images/ha-mcp-remote-muse-9-automation-editor.png)
+Asking for it disabled means nothing fires by surprise. Check it appears in your automations list, then delete it when you're done.
 
 That's it: Muse can now read and control your Home Assistant through HA-MCP.
 
