@@ -1,5 +1,7 @@
 # Use HA-MCP with Remote Access (Muse)
 
+*Last updated: 6 December 2026*
+
 This guide connects an AI app that runs **outside** Home Assistant to HA-MCP, so you can chat with it and have it control your home. It assumes you've already installed HA-MCP by following the [HA-MCP guide](HA-MCP.md).
 
 This version covers **Muse** (Meta's AI app, at [muse.ai](https://muse.ai/)). More apps may be added later.
@@ -173,9 +175,9 @@ That's it: Muse can now read and control your Home Assistant through HA-MCP.
 *Versions used for the screenshots in this guide (6 December 2026):*
 
 - *Home Assistant installation method: Home Assistant OS*
-- *Home Assistant Core: <!-- TO FILL from Settings → About -->*
-- *Supervisor: <!-- TO FILL -->*
-- *Operating System: <!-- TO FILL -->*
+- *Home Assistant Core: 2026.12.0*
+- *Supervisor: 2026.12.0*
+- *Operating System: 18.4*
 - *Frontend: <!-- TO FILL -->*
 - *HA-MCP: v9.4.0*
 - *Muse: web version (muse.ai), free plan*
