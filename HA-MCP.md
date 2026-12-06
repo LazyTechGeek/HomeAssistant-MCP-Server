@@ -204,6 +204,12 @@ Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch fo
 
 ![HA-MCP Settings panel, Tools tab](images/ha-mcp-15-settings-panel.png)
 
+> **Changed a setting? Restart HA-MCP.** Most settings say *Restart required*. When you change one, a **"Saved. Restart required."** message pops up at the bottom. Scroll back to the top and click **Restart HA-MCP Server** in the banner. (Or use **⋮ → Reload** on the HA-MCP entry in **Settings → Devices & services**.) Then start a new conversation with your AI.
+
+![Saved. Restart required.](images/ha-mcp-17a-saved-toast.png)
+
+![Restart HA-MCP Server banner](images/ha-mcp-17-restart-banner.png)
+
 <!-- TO EXPLAIN: other tabs (Server Settings, Backups, Tool Security Policies, Entity Visibility, Accessibility) -->
 
 <!-- TO CONFIRM: any restart prompt after Finish -->
