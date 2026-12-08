@@ -216,7 +216,7 @@ Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch fo
 
 ## Use HA-MCP with Assist
 
-If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed.
+If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed. Don't have one yet? See [Set up an AI conversation agent (Claude or ChatGPT)](AI-AGENT.md).
 
 1. Go to **Settings → Devices & services** and open your AI integration (for example **OpenAI Conversation**, not AI Task).
 2. Click the **cog** on the conversation agent your Assist uses.
