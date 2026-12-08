@@ -1,6 +1,6 @@
 # Connect Codex
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
+[← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
 *Article last updated: DD Month 2026*
 
@@ -83,4 +83,4 @@ Codex asks before using a Home Assistant tool. **Allow** approves it once; **All
 
 To leave Codex, type `/quit`. To remove Home Assistant from Codex: `codex mcp remove homeassistant`.
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
+[← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)

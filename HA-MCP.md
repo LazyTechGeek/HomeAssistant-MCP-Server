@@ -2,7 +2,7 @@
 
 *Draft. Steps are in order. Screenshots and exact wording get filled in one step at a time as each step is tested.*
 
-This is the **community ha-mcp** integration, installed from the Home Assistant Marketplace. It's separate from the built-in MCP Server covered in the [main guide](README.md).
+This is the **community ha-mcp** integration, installed from the Home Assistant Marketplace. It's separate from the built-in MCP Server covered in the [built-in MCP Server guide](BUILT-IN-MCP.md).
 
 > **Why start with the account?** The installer asks for the account's details partway through, so it's smoother to set it up **first** and have it ready.
 

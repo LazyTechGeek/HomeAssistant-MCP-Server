@@ -1,6 +1,6 @@
 # Connect Claude (website and desktop app)
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
+[← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
 *Article last updated: DD Month 2026*
 
@@ -50,7 +50,7 @@ Don't choose **Register automatically**: Home Assistant doesn't support it. Leav
 
 ▶ **Watch this step:** [Log in (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
-Home Assistant's login page opens and tells you that Claude is asking for access. Log in with the account you want Claude to use (see [Step 3 of the overview](README.md#step-3--create-a-dedicated-account-optional-recommended)).
+Home Assistant's login page opens and tells you that Claude is asking for access. Log in with the account you want Claude to use (see [Step 3 of the overview](BUILT-IN-MCP.md#step-3--create-a-dedicated-account-optional-recommended)).
 
 ![Home Assistant login page asking to give Claude access](images/claude-8-home-assistant-login.png)
 
@@ -72,4 +72,4 @@ Turn on the bedroom light
 
 Claude asks permission before using each tool, unless you choose to always allow it. The connector also works in the Claude phone app.
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
+[← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)

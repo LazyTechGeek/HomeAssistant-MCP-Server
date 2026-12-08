@@ -1,6 +1,6 @@
 # Connect ChatGPT (website and desktop app)
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
+[← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
 *Article last updated: DD Month 2026*
 
@@ -50,7 +50,7 @@ Click **Connect Home Assistant**.
 
 > This screen also explains that ChatGPT may use information from Home Assistant to improve its models if **Improve the model for everyone** is turned on in your ChatGPT data controls. Turn that off if you'd rather it didn't.
 
-Home Assistant's login page opens and tells you ChatGPT is asking for access. Log in with the account you want ChatGPT to use. It needs to be an administrator if you want the full Home Assistant tool set (see [the dedicated account tip](README.md#step-3--create-a-dedicated-account-optional-recommended)).
+Home Assistant's login page opens and tells you ChatGPT is asking for access. Log in with the account you want ChatGPT to use. It needs to be an administrator if you want the full Home Assistant tool set (see [the dedicated account tip](BUILT-IN-MCP.md#step-3--create-a-dedicated-account-optional-recommended)).
 
 ![Home Assistant login page asking to give ChatGPT access](images/chatgpt-home-assistant-login.png)
 
@@ -91,4 +91,4 @@ On the Plugins page, open your plugin → **Settings** → **Permission**:
 - **Allow low-risk tools** *(default)*: approves low-risk tools automatically
 - **Allow all tools**: never asks
 
-[← Back to overview](README.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
+[← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
