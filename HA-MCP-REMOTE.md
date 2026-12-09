@@ -1,6 +1,6 @@
 # Use HA-MCP with Remote Access (Muse)
 
-▶ **Watch the video:** [Remote access & Muse (15:17)](https://youtu.be/GzMvNu_40NM?t=917). The video gives an overview; this guide has the full steps.
+▶ **Watch the video:** [Remote access & Muse (15:17)](https://youtu.be/eBTRwECvjQY?t=917). The video gives an overview; this guide has the full steps.
 
 *Last updated: 9 December 2026*
 

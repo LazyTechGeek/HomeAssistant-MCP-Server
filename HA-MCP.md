@@ -1,6 +1,6 @@
 # ha-mcp: Community MCP Server for Home Assistant
 
-▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/GzMvNu_40NM)
+▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/eBTRwECvjQY)
 
 *Article last updated: 9 December 2026*
 
@@ -32,7 +32,7 @@ ha-mcp acts as a Home Assistant **administrator**. Anything the AI changes is do
 
 ### Option A – Dedicated account *(recommended)*
 
-▶ **Watch this step:** [Option A – Dedicated account (3:12)](https://youtu.be/GzMvNu_40NM?t=192)
+▶ **Watch this step:** [Option A – Dedicated account (3:12)](https://youtu.be/eBTRwECvjQY?t=192)
 
 The official docs say to use **Settings → People → Add person**, but all HA-MCP needs is a **login**, so **Add user** is simpler. (A *person* is only needed if you want to track someone's presence, like who's home.)
 
@@ -72,7 +72,7 @@ Then click **Create**.
 
 ### Option B – Long-lived token on your own account
 
-▶ **Watch this step:** [Option B – Long-lived token (4:20)](https://youtu.be/GzMvNu_40NM?t=260)
+▶ **Watch this step:** [Option B – Long-lived token (4:20)](https://youtu.be/eBTRwECvjQY?t=260)
 
 At the bottom of the sidebar, click your **profile name**.
 
@@ -104,7 +104,7 @@ Once you close the box, your new token appears in the list. You can delete it fr
 
 ## Step 2 – Install HA-MCP from the Marketplace
 
-▶ **Watch this step:** [Install HA-MCP (5:14)](https://youtu.be/GzMvNu_40NM?t=314)
+▶ **Watch this step:** [Install HA-MCP (5:14)](https://youtu.be/eBTRwECvjQY?t=314)
 
 In Home Assistant, click **Settings** at the bottom of the left-hand menu.
 
@@ -204,7 +204,7 @@ You'll land on the **HA-MCP Server** device page.
 
 > **"+2 disabled entities"** are the **Access** and **Read Only Mode** switches (Read Only Mode was added in 9.4.0). Both are disabled on purpose, so leave them. If you enable them, they become on/off switches that automations could flip by accident. You can turn Read Only Mode on from the HA-MCP panel instead.
 
-▶ **Watch this step:** [The HA-MCP panel and settings (8:24)](https://youtu.be/GzMvNu_40NM?t=504)
+▶ **Watch this step:** [The HA-MCP panel and settings (8:24)](https://youtu.be/eBTRwECvjQY?t=504)
 
 An **HA-MCP** panel also appears in your sidebar. It's where you manage tools and server settings.
 
@@ -226,7 +226,7 @@ Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch fo
 
 ## Use HA-MCP with Assist
 
-▶ **Watch this step:** [OpenAI (11:52)](https://youtu.be/GzMvNu_40NM?t=712) · [Claude (14:40)](https://youtu.be/GzMvNu_40NM?t=880)
+▶ **Watch this step:** [OpenAI (11:52)](https://youtu.be/eBTRwECvjQY?t=712) · [Claude (14:40)](https://youtu.be/eBTRwECvjQY?t=880)
 
 If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed. Don't have one yet? See [Set up an AI conversation agent (Claude or ChatGPT)](AI-AGENT.md).
 
@@ -238,7 +238,7 @@ If you already have an AI conversation agent in Home Assistant, give it HA-MCP's
 
 ![OpenAI agent AI tools, with HA-MCP Server (tool search)](images/ha-mcp-16-agent-ai-tools.png)
 
-▶ **Watch this step:** [Demo: creating an automation with Assist (16:17)](https://youtu.be/GzMvNu_40NM?t=977)
+▶ **Watch this step:** [Demo: creating an automation with Assist (16:17)](https://youtu.be/eBTRwECvjQY?t=977)
 
 Now ask Assist something like:
 

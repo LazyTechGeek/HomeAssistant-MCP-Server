@@ -1,6 +1,6 @@
 # Set Up an AI Conversation Agent (Claude or ChatGPT)
 
-▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/GzMvNu_40NM)
+▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/eBTRwECvjQY)
 
 *Last updated: 8 December 2026*
 
