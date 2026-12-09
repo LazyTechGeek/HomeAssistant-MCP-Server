@@ -2,7 +2,7 @@
 
 [← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
-*Article last updated: DD Month 2026*
+*Article last updated: 9 December 2026*
 
 Claude Code is Claude for your terminal (and the **Code** tab of the Claude desktop app).
 
@@ -11,8 +11,6 @@ Claude Code is Claude for your terminal (and the **Code** tab of the Claude desk
 The steps below add Home Assistant to Claude Code directly. They were tested on Windows in PowerShell, **without** administrator rights.
 
 ## Step 1 – Install Claude Code for the terminal
-
-▶ **Watch this step:** [Install Claude Code (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 The big **Download** button on [the Claude Code page](https://claude.com/product/claude-code) installs the **Claude desktop app**. That has a Code tab, but it does **not** install the `claude` command these steps need. Install the terminal version instead.
 
@@ -47,8 +45,6 @@ $env:Path += ";$env:USERPROFILE\.local\bin"
 
 ## Step 2 – Add Home Assistant
 
-▶ **Watch this step:** [Add Home Assistant (0:00)](https://youtu.be/VIDEO_ID?t=0)
-
 At the normal PowerShell prompt (`PS C:\...>`), run this, replacing the address with **your own address ending in `/api/mcp`**:
 
 ```
@@ -61,8 +57,6 @@ claude mcp add --scope user --transport http home-assistant https://EXAMPLE.ui.n
 ![Claude Code confirms the server was added](images/claude-code-mcp-added.png)
 
 ## Step 3 – Log in to Home Assistant
-
-▶ **Watch this step:** [Log in (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 ```
 claude mcp login home-assistant
@@ -79,8 +73,6 @@ Back in the terminal you'll see **Authenticated with "home-assistant"**:
 ![Authenticated in the terminal](images/claude-code-mcp-login-authenticated.png)
 
 ## Step 4 – Start Claude Code and check it's connected
-
-▶ **Watch this step:** [Check it's connected (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 ```
 claude

@@ -1,5 +1,7 @@
 # Set Up an AI Conversation Agent (Claude or ChatGPT)
 
+▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/GzMvNu_40NM)
+
 *Last updated: 8 December 2026*
 
 Before HA-MCP can do anything from Assist, Home Assistant needs an **AI conversation agent**: the AI that Assist talks to. This guide adds one using either:

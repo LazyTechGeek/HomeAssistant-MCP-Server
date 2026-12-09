@@ -2,13 +2,11 @@
 
 [← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
-*Article last updated: DD Month 2026*
+*Article last updated: 9 December 2026*
 
 ChatGPT connects to Home Assistant from the internet, so your Home Assistant must be reachable remotely over HTTPS (standard port).
 
 ## Step 1 – Open Add custom MCP server
-
-▶ **Watch this step:** [Open Add custom MCP server (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Go to [chatgpt.com/plugins](https://chatgpt.com/plugins), click **Add** (top right), then **Add custom MCP server**.
 
@@ -25,8 +23,6 @@ Click your profile picture (bottom left) → **Settings** → **Plugins**, then 
 
 ## Step 2 – Fill in the form
 
-▶ **Watch this step:** [Fill in the form (0:00)](https://youtu.be/VIDEO_ID?t=0)
-
 - **Name:** `Home Assistant`
 - **Connection:** leave **Server URL** selected and enter your address **ending in `/api/mcp`**, for example `https://EXAMPLE.ui.nabu.casa/api/mcp`
 - **Authentication:** `OAuth` (leave **Advanced OAuth settings** alone)
@@ -41,8 +37,6 @@ Click **Create as a plugin**.
 > ![ChatGPT rejecting a local address](images/chatgpt-local-url-error.png)
 
 ## Step 3 – Connect and log in
-
-▶ **Watch this step:** [Connect and log in (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Click **Connect Home Assistant**.
 
@@ -63,8 +57,6 @@ If you see this instead, your address is wrong. Uninstall the plugin and add it 
 ![We couldn't confirm the connection](images/chatgpt-could-not-confirm.png)
 
 ## Step 4 – Test it
-
-▶ **Watch this step:** [Test it (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 In ChatGPT you use the plugin by mentioning it with **@**. The quickest way: on the Plugins page, search for your plugin, click the **⋯** menu and choose **Try now**.
 

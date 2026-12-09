@@ -1,6 +1,8 @@
 # Use HA-MCP with Remote Access (Muse)
 
-*Last updated: 6 December 2026*
+▶ **Watch the video:** [Remote access & Muse (15:17)](https://youtu.be/GzMvNu_40NM?t=917). The video gives an overview; this guide has the full steps.
+
+*Last updated: 9 December 2026*
 
 This guide connects an AI app that runs **outside** Home Assistant to HA-MCP, so you can chat with it and have it control your home. It assumes you've already installed HA-MCP by following the [HA-MCP guide](HA-MCP.md).
 

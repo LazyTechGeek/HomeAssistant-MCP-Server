@@ -2,7 +2,7 @@
 
 Plug AI directly into Home Assistant so it can control your devices, check your logs for errors, create automations or even redesign your dashboards. There are two main MCP servers for Home Assistant. Pick the guide that matches the one you want.
 
-▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/VIDEO_ID)
+▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/GzMvNu_40NM)
 
 ## Which one do I need?
 

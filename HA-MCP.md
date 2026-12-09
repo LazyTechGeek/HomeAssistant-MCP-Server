@@ -1,6 +1,8 @@
 # ha-mcp: Community MCP Server for Home Assistant
 
-*Draft. Steps are in order. Screenshots and exact wording get filled in one step at a time as each step is tested.*
+▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/GzMvNu_40NM)
+
+*Article last updated: 9 December 2026*
 
 This is the **community ha-mcp** integration, installed from the Home Assistant Marketplace. It's separate from the built-in MCP Server covered in the [built-in MCP Server guide](BUILT-IN-MCP.md).
 
@@ -29,6 +31,8 @@ ha-mcp acts as a Home Assistant **administrator**. Anything the AI changes is do
 | Easy to switch off? | Yes, disable that one account | Delete the token |
 
 ### Option A – Dedicated account *(recommended)*
+
+▶ **Watch this step:** [Option A – Dedicated account (3:12)](https://youtu.be/GzMvNu_40NM?t=192)
 
 The official docs say to use **Settings → People → Add person**, but all HA-MCP needs is a **login**, so **Add user** is simpler. (A *person* is only needed if you want to track someone's presence, like who's home.)
 
@@ -68,6 +72,8 @@ Then click **Create**.
 
 ### Option B – Long-lived token on your own account
 
+▶ **Watch this step:** [Option B – Long-lived token (4:20)](https://youtu.be/GzMvNu_40NM?t=260)
+
 At the bottom of the sidebar, click your **profile name**.
 
 ![Your profile name at the bottom of the sidebar](images/ha-mcp-token-1-profile.png)
@@ -97,6 +103,8 @@ Once you close the box, your new token appears in the list. You can delete it fr
 > **Tip:** while you're on the Security page, check your other tokens and delete any you no longer use, and consider turning on **multi-factor authentication** for your account.
 
 ## Step 2 – Install HA-MCP from the Marketplace
+
+▶ **Watch this step:** [Install HA-MCP (5:14)](https://youtu.be/GzMvNu_40NM?t=314)
 
 In Home Assistant, click **Settings** at the bottom of the left-hand menu.
 
@@ -196,6 +204,8 @@ You'll land on the **HA-MCP Server** device page.
 
 > **"+2 disabled entities"** are the **Access** and **Read Only Mode** switches (Read Only Mode was added in 9.4.0). Both are disabled on purpose, so leave them. If you enable them, they become on/off switches that automations could flip by accident. You can turn Read Only Mode on from the HA-MCP panel instead.
 
+▶ **Watch this step:** [The HA-MCP panel and settings (8:24)](https://youtu.be/GzMvNu_40NM?t=504)
+
 An **HA-MCP** panel also appears in your sidebar. It's where you manage tools and server settings.
 
 ![HA-MCP in the sidebar](images/ha-mcp-14-sidebar-panel.png)
@@ -216,6 +226,8 @@ Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch fo
 
 ## Use HA-MCP with Assist
 
+▶ **Watch this step:** [OpenAI (11:52)](https://youtu.be/GzMvNu_40NM?t=712) · [Claude (14:40)](https://youtu.be/GzMvNu_40NM?t=880)
+
 If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed. Don't have one yet? See [Set up an AI conversation agent (Claude or ChatGPT)](AI-AGENT.md).
 
 1. Go to **Settings → Devices & services** and open your AI integration (for example **OpenAI Conversation**, not AI Task).
@@ -225,6 +237,8 @@ If you already have an AI conversation agent in Home Assistant, give it HA-MCP's
 5. Click **Submit**.
 
 ![OpenAI agent AI tools, with HA-MCP Server (tool search)](images/ha-mcp-16-agent-ai-tools.png)
+
+▶ **Watch this step:** [Demo: creating an automation with Assist (16:17)](https://youtu.be/GzMvNu_40NM?t=977)
 
 Now ask Assist something like:
 

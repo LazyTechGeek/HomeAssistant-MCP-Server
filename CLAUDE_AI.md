@@ -2,13 +2,11 @@
 
 [← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
-*Article last updated: DD Month 2026*
+*Article last updated: 9 December 2026*
 
 Claude connects to Home Assistant **from Anthropic's cloud**, even when you use the desktop app, so your Home Assistant must be reachable from the internet over HTTPS (standard port). On the free Claude plan you can add one custom connector.
 
 ## Step 1 – Open Add custom connector
-
-▶ **Watch this step:** [Open Add custom connector (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 The steps are the same on the website ([claude.ai](https://claude.ai)) and in the Claude desktop app. The screenshots are from the website; the desktop app looks almost identical (it just doesn't show the "Claude" title above the menu).
 
@@ -23,8 +21,6 @@ The steps are the same on the website ([claude.ai](https://claude.ai)) and in th
 > The official docs mention a connectors page. The quickest route is **Plugins → Add**. Going through **Settings → Plugins** shows your connectors but no Add button.
 
 ## Step 2 – Name and URL
-
-▶ **Watch this step:** [Name and URL (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 ![Empty Add custom connector form](images/claude-5-add-custom-connector-form.png)
 
@@ -47,8 +43,6 @@ Don't choose **Register automatically**: Home Assistant doesn't support it. Leav
 ![Authentication and OAuth client options](images/claude-7-auth-options.png)
 
 ## Step 4 – Log in to Home Assistant
-
-▶ **Watch this step:** [Log in (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Home Assistant's login page opens and tells you that Claude is asking for access. Log in with the account you want Claude to use (see [Step 3 of the overview](BUILT-IN-MCP.md#step-3--create-a-dedicated-account-optional-recommended)).
 

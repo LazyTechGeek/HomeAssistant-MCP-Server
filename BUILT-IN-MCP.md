@@ -2,11 +2,7 @@
 
 Connect an AI app like Claude or ChatGPT to Home Assistant, so you can chat to your smart home: control devices, check your logs, and write automations that already use your real entity IDs. It uses the **Model Context Protocol (MCP) Server** integration that's built into Home Assistant, so there's nothing to install from HACS.
 
-▶ **Watch the video:** [VIDEO TITLE](https://youtu.be/VIDEO_ID)
-
-[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
-
-*Article last updated: DD Month 2026*
+*Article last updated: 9 December 2026*
 
 <!-- TOC -->
 **Contents**
@@ -33,8 +29,6 @@ Connect an AI app like Claude or ChatGPT to Home Assistant, so you can chat to y
 
 ## Step 1 – Enable the MCP Server
 
-▶ **Watch this step:** [Enable the MCP Server (0:00)](https://youtu.be/VIDEO_ID?t=0)
-
 Go to **Settings → System → AI**. On the **Model Context Protocol** card, click **Enable**.
 
 ![Model Context Protocol card with the Enable button](images/enable-mcp-button.png)
@@ -53,8 +47,6 @@ Once it's enabled, the card shows your URLs:
 To switch it off later, use the three-dot menu on the card and choose **Disable**.
 
 ## Step 2 – Decide what the AI can access
-
-▶ **Watch this step:** [Decide what the AI can access (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Click the **cog** next to **Main URL**:
 
@@ -86,8 +78,6 @@ These options only apply to the **Main URL**. Individual URLs ignore them and ar
 Full details: [official MCP Server documentation](https://www.home-assistant.io/integrations/mcp_server/).
 
 ## Step 3 – Create a dedicated account *(optional, recommended)*
-
-▶ **Watch this step:** [Create a dedicated account (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Instead of logging your AI app in with your own account, create one just for it:
 
@@ -125,8 +115,6 @@ https://EXAMPLE.ui.nabu.casa/api/mcp
 
 ## Step 5 – Connect your AI app
 
-▶ **Watch this step:** [Connect Claude (0:00)](https://youtu.be/VIDEO_ID?t=0)
-
 Pick your app. Each guide has screenshots and has been tested.
 
 ### 🟠 [Claude (website and desktop app) →](CLAUDE_AI.md)
@@ -139,8 +127,6 @@ Pick your app. Each guide has screenshots and has been tested.
 
 
 ## Step 6 – Test it
-
-▶ **Watch this step:** [Test it (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Ask your AI to turn on a light:
 

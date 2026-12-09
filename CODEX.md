@@ -2,13 +2,11 @@
 
 [← Back to the built-in MCP guide](BUILT-IN-MCP.md) · Other apps: [Claude](CLAUDE_AI.md) · [ChatGPT](CHATGPT.md) · [Claude Code](CLAUDE_CODE.md) · [Codex](CODEX.md)
 
-*Article last updated: DD Month 2026*
+*Article last updated: 9 December 2026*
 
 Codex is OpenAI's coding assistant for the terminal, and you sign in with your ChatGPT account. These steps were tested on Windows in PowerShell, **without** administrator rights.
 
 ## Step 1 – Install Codex
-
-▶ **Watch this step:** [Install Codex (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 Go to the [Codex CLI page](https://learn.chatgpt.com/docs/codex/cli), choose your platform (Windows, macOS, Linux, npm or Homebrew) and copy the install command. On Windows, paste it into **PowerShell** and press Enter.
 
@@ -36,8 +34,6 @@ The first time, choose **Sign in with ChatGPT** and log in through your browser.
 Type `/quit` to leave Codex again.
 
 ## Step 3 – Add Home Assistant
-
-▶ **Watch this step:** [Add Home Assistant (0:00)](https://youtu.be/VIDEO_ID?t=0)
 
 At the normal PowerShell prompt (`PS C:\...>`), **not inside Codex**, run this with **your own address ending in `/api/mcp`**:
 
