@@ -1,27 +1,31 @@
-# Set Up an AI Conversation Agent (Claude or ChatGPT)
+# Set Up an AI Conversation Agent (Claude, ChatGPT or Gemini)
 
 ▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/eBTRwECvjQY)
 
-*Last updated: 8 December 2026*
+*Last updated: 10 December 2026*
 
-Before HA-MCP can do anything from Assist, Home Assistant needs an **AI conversation agent**: the AI that Assist talks to. This guide adds one using either:
+Before HA-MCP can do anything from Assist, Home Assistant needs an **AI conversation agent**: the AI that Assist talks to.
+
+These aren't the only options. Home Assistant has integrations for several AI providers (Ollama for local AI, for example), and the process is very similar for all of them: add the integration, give it an API key, then tick HA-MCP in its conversation agent's settings. This guide documents three examples:
 
 - **Anthropic** (that's **Claude**)
 - **OpenAI** (that's **ChatGPT**)
+- **Google** (that's **Gemini**)
 
 You only need one. Once it's set up, go back to the [HA-MCP guide](HA-MCP.md#use-ha-mcp-with-assist) to give it access to HA-MCP.
 
 ## What you need
 
-- An **API key** from Anthropic or OpenAI. Don't have one yet? See [Get an API key](#get-an-api-key).
-- A payment method on that account. API keys are **pay-as-you-go** and billed separately from a Claude or ChatGPT subscription, so set a spend limit (covered below).
+- An **API key** from Anthropic, OpenAI or Google. Don't have one yet? See [Get an API key](#get-an-api-key).
+- **Claude and ChatGPT:** a payment method on that account. API keys are **pay-as-you-go** and billed separately from a Claude or ChatGPT subscription, so set a spend limit (covered below).
+- **Gemini:** has a **free tier**, so no payment method is needed. It's rate-limited, and Google may use your prompts and responses to improve its products.
 
 ## Contents
 
 1. [Add the integration](#step-1--add-the-integration)
-2. [Claude (Anthropic)](#step-2a--claude-anthropic) **or** [ChatGPT (OpenAI)](#step-2b--chatgpt-openai)
+2. [Claude (Anthropic)](#step-2a--claude-anthropic), [ChatGPT (OpenAI)](#step-2b--chatgpt-openai) **or** [Gemini (Google)](#step-2c--gemini-google)
 3. [Make it your Assist agent](#step-3--make-it-your-assist-agent)
-4. [Get an API key](#get-an-api-key): [Claude](#claude-api-key) · [OpenAI](#openai-api-key)
+4. [Get an API key](#get-an-api-key): [Claude](#claude-api-key) · [OpenAI](#openai-api-key) · [Gemini](#gemini-api-key)
 
 ## Step 1 – Add the integration
 
@@ -37,7 +41,7 @@ You only need one. Once it's set up, go back to the [HA-MCP guide](HA-MCP.md#use
 
    ![Add integration button](images/agent-3-add-integration.png)
 
-Now follow **either** 2A for Claude **or** 2B for ChatGPT.
+Now follow **2A** for Claude, **2B** for ChatGPT **or** **2C** for Gemini.
 
 ## Step 2A – Claude (Anthropic)
 
@@ -91,19 +95,57 @@ Go to [Step 3](#step-3--make-it-your-assist-agent).
 
    ![OpenAI conversation settings](images/agent-openai-18-new-agent-defaults.png)
 
+## Step 2C – Gemini (Google)
+
+1. Search for **Google Gemini**. You'll see a **Google** brand at the top as well; ignore that. Click **Google Gemini** under **Integrations** (anywhere on the row).
+
+   ![Searching for Google Gemini](images/agent-gemini-4-search-gemini.png)
+
+2. Paste the **API key** you got earlier and click **Submit**. No key yet? [Get a Gemini API key](#gemini-api-key), then come back.
+
+   ![Key pasted, Submit](images/agent-gemini-5-paste-key-submit.png)
+
+3. **Name and assign:** it creates several devices, including **Google AI Task**, **Google AI Conversation** and **Google AI STT** (speech-to-text), all using **gemini-3.1-flash-lite** by default. Optionally rename them or pick an **Area**, then click **Finish**. If you leave everything as it is, click **Skip and finish**.
+
+   ![Name and assign](images/agent-gemini-6-name-and-assign.png)
+
+4. You'll land on the **Google Gemini** integration page. Next to **Google AI Conversation**, click the **cog** (it says *Reconfigure conversation agent* when you hover over it).
+
+   ![Google Gemini integration page: the conversation agent's cog](images/agent-gemini-7-integration-page.png)
+
+5. Under **AI tools**, tick **HA-MCP Server (tool search)**. Leave **Device control** ticked. Click **Submit**.
+
+   > **Don't see HA-MCP Server (tool search)?** It only appears once HA-MCP is installed. If you haven't installed it yet, follow the [HA-MCP guide](HA-MCP.md), then come back to this cog and tick it.
+
+   ![Google AI Conversation settings: HA-MCP Server (tool search) ticked](images/agent-gemini-8-ai-tools.png)
+
+6. **Model (optional):** **Recommended model settings** is ticked by default and works fine. Untick it only if you want to pick a different Gemini model or change advanced options.
+
+   > **Leave Google Search off.** Gemini's Google Search tool can't be combined with other tools, so if it's switched on, Gemini can't use HA-MCP.
+
+Go to [Step 3](#step-3--make-it-your-assist-agent).
+
 ## Step 3 – Make it your Assist agent
 
 1. Go to **Settings → Voice assistants**.
-2. Open your assistant and set **Conversation agent** to **Claude conversation** or **OpenAI Conversation**.
+2. Open your assistant and set **Conversation agent** to **Claude conversation**, **OpenAI Conversation** or **Google AI Conversation**.
 3. Click **Update**.
 
-Then head back to the [HA-MCP guide](HA-MCP.md#use-ha-mcp-with-assist) and tick **HA-MCP Server (tool search)** in the agent's settings.
+Then head back to the [HA-MCP guide](HA-MCP.md#use-ha-mcp-with-assist) and tick **HA-MCP Server (tool search)** in the agent's settings, if you haven't already.
+
+**Try it:** open **Assist** and ask for something Assist can't do on its own, such as creating an automation:
+
+```
+Create an automation called AI test that turns on the Kitchen light at 7am every day, but leave it disabled.
+```
+
+Turning a light on isn't a good test, because Assist can already do that without HA-MCP.
 
 ---
 
 ## Get an API key
 
-Your API key is like a password: anyone with it can run up charges on your account. Copy it somewhere safe, never share it, and set a spend limit.
+Your API key is like a password: anyone with it can run up charges on your account. Copy it somewhere safe, never share it, and (for Claude and OpenAI) set a spend limit.
 
 ### Claude API key
 
@@ -166,6 +208,50 @@ Your API key is like a password: anyone with it can run up charges on your accou
    ![Key in the list](images/agent-openai-12-key-created.png)
 
 [← Back to ChatGPT setup](#step-2b--chatgpt-openai)
+
+### Gemini API key
+
+1. Go to **[aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)** and sign in with your Google account.
+
+2. **First time using AI Studio?** You'll see a welcome screen and a short questionnaire first. If you've used it before, skip to step 4.
+
+   On **Welcome to Google AI Studio**, tick the box confirming you're **18 or over** (it's required). The email box below it is optional, so you can leave it unticked. Click **Continue**.
+
+   ![Welcome to Google AI Studio: tick the 18+ box, Continue](images/agent-gemini-10-ai-studio-welcome.png)
+
+3. A short **What brings you to Google AI Studio?** questionnaire may follow. Click **Skip** on each page. It doesn't change anything.
+
+   ![Questionnaire: Skip](images/agent-gemini-11-questionnaire-skip.png)
+
+4. Make sure **API Keys** is selected in the sidebar. It will be if you used the link above. The list is empty if this is your first key.
+
+   ![API Keys in the sidebar](images/agent-gemini-12a-sidebar-api-keys.png)
+
+5. Click **Create API key** (top right).
+
+   ![Create API key](images/agent-gemini-12b-create-api-key.png)
+
+6. In **Create a new key**:
+   - **Name your key:** it defaults to *Gemini API Key*. Change it to something you'll recognise later, e.g. **HA-MCP**.
+   - **Choose an imported project:** leave it as **Default Gemini Project**.
+
+   Click **Create key**.
+
+   ![Create a new key: name, project, Create key](images/agent-gemini-13-create-new-key.png)
+
+7. **Copy the key.** The **API key details** box shows your key. Click **Copy key**.
+
+   ![API key details: Copy key](images/agent-gemini-14-api-key-details.png)
+
+   Unlike Claude and OpenAI, Gemini lets you **copy the key again later**: it's listed on the **API Keys** page with a copy button. It's still worth keeping it somewhere secure in case Google changes this. Treat it like a password, since anyone with it can use your account. The **Billing Tier** column shows **Free tier**.
+
+   ![Key in the list: copy button and Free tier](images/agent-gemini-15-key-in-list.png)
+
+8. **Don't click Set up billing** if you want to stay on the free tier.
+
+Now that you have your key, open your **Home Assistant** in a browser and follow [Step 1](#step-1--add-the-integration) (Settings → Devices & services → Add integration), then [Step 2C](#step-2c--gemini-google).
+
+[← Back to Gemini setup](#step-2c--gemini-google)
 
 ---
 

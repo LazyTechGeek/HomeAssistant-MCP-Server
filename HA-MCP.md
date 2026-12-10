@@ -228,7 +228,7 @@ Open it to see every tool HA-MCP gives the AI, grouped by area, with a switch fo
 
 ▶ **Watch this step:** [OpenAI (11:52)](https://youtu.be/eBTRwECvjQY?t=712) · [Claude (14:40)](https://youtu.be/eBTRwECvjQY?t=880)
 
-If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed. Don't have one yet? See [Set up an AI conversation agent (Claude or ChatGPT)](AI-AGENT.md).
+If you already have an AI conversation agent in Home Assistant, give it HA-MCP's tools. No remote access needed. Don't have one yet? See [Set up an AI conversation agent (Claude, ChatGPT or Gemini)](AI-AGENT.md). Any AI conversation agent works (Ollama too); those three are just the examples documented.
 
 1. Go to **Settings → Devices & services** and open your AI integration (for example **OpenAI Conversation**, not AI Task).
 2. Click the **cog** on the conversation agent your Assist uses.

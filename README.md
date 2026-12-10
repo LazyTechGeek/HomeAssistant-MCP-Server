@@ -21,8 +21,13 @@ Plug AI directly into Home Assistant so it can control your devices, check your 
 ## HA-MCP (community, from the Marketplace)
 
 1. **[Install and set up HA-MCP](HA-MCP.md):** create the account it signs in with, install it from the Marketplace, the key settings, and give your conversation agent access to it. *(This is the one in the video.)*
-2. **[Set up an AI conversation agent (Claude or ChatGPT)](AI-AGENT.md):** add Anthropic or OpenAI to Home Assistant, including how to get an API key. You need this before HA-MCP works with Assist.
+2. **[Set up an AI conversation agent (Claude, ChatGPT or Gemini)](AI-AGENT.md):** add Anthropic, OpenAI or Google Gemini to Home Assistant, including how to get an API key. Other AI integrations (such as Ollama) work the same way. You need this before HA-MCP works with Assist.
 3. **[Use HA-MCP with remote access (Muse)](HA-MCP-REMOTE.md):** connect an AI app outside Home Assistant, like Meta's Muse AI, including the exact prompts.
+
+**Two ways to use HA-MCP:**
+
+- **Inside Home Assistant (Assist):** no remote access needed. HA-MCP plugs into whichever AI conversation agent you've added to Home Assistant (OpenAI, Anthropic, Google Gemini, Ollama and others). Tick **HA-MCP Server (tool search)** in that agent's settings and Assist can use it. See guides 1 and 2.
+- **From an AI app outside Home Assistant:** you chat in the app itself (web or desktop), not in Assist. Add HA-MCP to the app as a **custom connector** and turn on **remote access** in HA-MCP. See guide 3.
 
 ## Built-in MCP Server
 
