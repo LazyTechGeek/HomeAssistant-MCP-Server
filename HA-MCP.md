@@ -74,6 +74,8 @@ Then click **Create**.
 
 ▶ **Watch this step:** [Option B – Long-lived token (4:20)](https://youtu.be/eBTRwECvjQY?t=260)
 
+> **Better: make the token on a dedicated account.** A token always belongs to the account you're logged in as when you create it, so anything the AI does shows as *you*. You don't have to, but it's better to first create a dedicated admin account (the same steps as Option A), log out, log in to Home Assistant as that account, then follow the steps below. The AI's changes then show under that account, and you can disable it without touching your own login. (Thanks to Jason Wienert for pointing this out.)
+
 At the bottom of the sidebar, click your **profile name**.
 
 ![Your profile name at the bottom of the sidebar](images/ha-mcp-token-1-profile.png)
