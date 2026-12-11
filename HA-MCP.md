@@ -2,7 +2,7 @@
 
 ▶ **Watch the video:** [Give AI the Keys to Your Home Assistant (HA-MCP Setup Guide)](https://youtu.be/eBTRwECvjQY)
 
-*Article last updated: 9 December 2026*
+*Article last updated: 11 December 2026*
 
 This is the **community ha-mcp** integration, installed from the Home Assistant Marketplace. It's separate from the built-in MCP Server covered in the [built-in MCP Server guide](BUILT-IN-MCP.md).
 
